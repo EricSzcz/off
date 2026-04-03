@@ -1,0 +1,30 @@
+[project]
+name = "off"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.42.59",
+    "celery[redis]>=5.6.2",
+    "django>=5.0",
+    "django-environ>=0.13.0",
+    "djangorestframework>=3.16.1",
+    "djangorestframework-simplejwt>=5.5.1",
+    "drf-spectacular[sidecar]>=0.29.0",
+    "openpyxl>=3.1.5",
+    "pillow>=12.1.1",
+    "psycopg2-binary>=2.9.11",
+    "python-dateutil>=2.9.0.post0",
+    "redis>=6.4.0",
+    "reportlab>=4.4.10",
+    "stripe>=14.4.0",
+]
+
+[dependency-groups]
+dev = [
+    "factory-boy>=3.3.3",
+    "faker>=40.5.1",
+    "pytest>=9.0.2",
+    "pytest-celery>=1.2.1",
+    "pytest-django>=4.12.0",
+]
